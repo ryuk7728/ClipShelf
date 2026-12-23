@@ -6,7 +6,11 @@ A clipboard history picker for macOS. Press **Option + V** to find something you
 
 Requires macOS Ventura 13 or later. One download supports Apple silicon and Intel. No developer tools are needed for the prebuilt app.
 
-<img src="docs/compact.png" width="600" alt="ClipShelf Compact design preview with a search field, recent clips and keyboard shortcuts">
+## See it in 12 seconds
+
+[![ClipShelf demo. Press Option + V, search for brunch, press Return to copy, then Command + V to paste into a note.](docs/ClipShelf.gif)](https://github.com/ryuk7728/ClipShelf/releases/download/v2.0.0/ClipShelf-Demo.mp4)
+
+[Download the 1080p demo (MP4)](https://github.com/ryuk7728/ClipShelf/releases/download/v2.0.0/ClipShelf-Demo.mp4) · [View a still image](docs/compact.png)
 
 ## Install
 
