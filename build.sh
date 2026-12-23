@@ -13,5 +13,5 @@ lipo -create .build/ClipShelf-arm64 .build/ClipShelf-x86_64 -output "$dest/MacOS
 cp Info.plist "$dest/"
 codesign --force --sign - ClipShelf.app
 codesign --verify --strict ClipShelf.app
-lipo -verify_arch arm64 x86_64 "$dest/MacOS/ClipShelf"
+lipo "$dest/MacOS/ClipShelf" -verify_arch arm64 x86_64
 echo "Ready: $PWD/ClipShelf.app"
